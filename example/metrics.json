@@ -1,0 +1,25 @@
+{
+  "type": "deterministic synthetic construction",
+  "n": 900,
+  "events": 200,
+  "logit_shift": 0.6931471805599453,
+  "threshold": 0.2,
+  "baseline": {
+    "auroc": 0.7771428571428571,
+    "mean_risk": 0.2222222222222222,
+    "brier": 0.1428,
+    "selected": 400,
+    "true_positives": 156,
+    "false_positives": 244,
+    "net_benefit": 0.10555555555555556
+  },
+  "shifted": {
+    "auroc": 0.7771428571428571,
+    "mean_risk": 0.3326776430434696,
+    "brier": 0.157605221168,
+    "selected": 600,
+    "true_positives": 184,
+    "false_positives": 416,
+    "net_benefit": 0.08888888888888889
+  }
+}
